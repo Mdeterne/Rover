@@ -18,6 +18,10 @@ public class Rover {
 		return coordonate;
 	}
 	
+	public Direction direction() {
+		return direction;
+	}
+	
 	public void forward() {
 		if (direction == Direction.N) {
 			coordonate = new Coordonate(coordonate.x(),coordonate.y()+1);

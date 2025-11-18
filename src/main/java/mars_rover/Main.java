@@ -29,14 +29,14 @@ public class Main {
 					rover.forward();
 					if(map.isPositionWithObstacle(rover.coordonate())) {
 						rover.backward();
-						
+						obstacle = true;
 					}
 				}
 				if (commands.charAt(i) == 'b') {
 					rover.backward();
 					if(map.isPositionWithObstacle(rover.coordonate())) {
 						rover.forward();
-						System.out.println("un obstacle a été rencontrée voici vos coordonées: "+rover.coordonate());
+						obstacle = true;
 					}
 				}
 				if (commands.charAt(i) == 'r') {
@@ -52,6 +52,7 @@ public class Main {
 			}
 			System.out.println("votre commande a bien été réaliser");
 			System.out.println("coordonnées actuels: "+rover.coordonate());
+			System.out.println("pointant vers: "+rover.direction());
 		}
 	}
 }
