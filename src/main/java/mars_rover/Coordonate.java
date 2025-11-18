@@ -8,4 +8,9 @@ public record Coordonate (int x,int y){
 		Objects.requireNonNull(x);
 		Objects.requireNonNull(y);
 	}
+	
+	@Override
+	public String toString() {
+		return x+","+y;
+	}
 }

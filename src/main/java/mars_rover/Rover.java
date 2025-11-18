@@ -14,12 +14,8 @@ public class Rover {
 		this(new Coordonate(0,0), Direction.E);
 	}
 	
-	public int x() {
-		return coordonate.x();
-	}
-	
-	public int y() {
-		return coordonate.y();
+	public Coordonate coordonate() {
+		return coordonate;
 	}
 	
 	public void forward() {
@@ -49,7 +45,7 @@ public class Rover {
 		}
 	}
 	
-	public void Backward() {
+	public void backward() {
 		if (direction == Direction.S) {
 			coordonate = new Coordonate(coordonate.x(),coordonate.y()+1);
 			if(coordonate.y() == 10) {
